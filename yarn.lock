@@ -4296,12 +4296,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/user-event@npm:^14.6.13":
-  version: 14.6.13
-  resolution: "@testing-library/user-event@npm:14.6.13"
+"@testing-library/user-event@npm:^14.6.14":
+  version: 14.6.14
+  resolution: "@testing-library/user-event@npm:14.6.14"
   peerDependencies:
     "@testing-library/dom": ">=7.21.4"
-  checksum: 98c62d5d7fb06b6c01f8327bf4d765034471029fdda98fb3d03b298a18b3e5b4f104799063eb6447eafb2ca0261cd1fed8ae5ee22618b9d930d5827e0fa4e1da
+  checksum: f11939669d5cfd73751b83d0ad399f2b1eae0b9b7d566e484709c917838f58fdc64b520958eb219a102b9ff59c7ad990ed2bb8c7d4caeb178cd9fdb148395154
   languageName: node
   linkType: hard
 
@@ -7652,7 +7652,7 @@ __metadata:
     "@emotion/styled": ^11.14.1
     "@testing-library/jest-dom": ^8.0.0
     "@testing-library/react": ^16.3.3
-    "@testing-library/user-event": ^14.6.13
+    "@testing-library/user-event": ^14.6.14
     "@types/jest": ^30.0.0
     "@types/node": ^26.6.11
     "@types/object-hash": ^3.0.6
