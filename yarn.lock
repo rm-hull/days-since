@@ -7678,7 +7678,7 @@ __metadata:
     prettier: ^3.10.2
     react: ^19.3.1
     react-dom: ^19.3.1
-    react-error-boundary: ^6.1.6
+    react-error-boundary: ^6.1.7
     react-icons: ^5.7.0
     react-router-dom: ^7.18.7
     react-scripts: 5.0.1
@@ -14742,16 +14742,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-error-boundary@npm:^6.1.6":
-  version: 6.1.6
-  resolution: "react-error-boundary@npm:6.1.6"
+"react-error-boundary@npm:^6.1.7":
+  version: 6.1.7
+  resolution: "react-error-boundary@npm:6.1.7"
   peerDependencies:
     "@types/react": ^18.0.0 || ^19.0.0
     react: ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 4d6c0d94bf25401adbad49b6df6db5aadca1bfbff0ecceda57b65f8ef5390963f2237bd9eb333c8f5bbd4409a688d6551f1e56934ded270d38ab607323e0202f
+  checksum: 6bc164c18b3c980cd9ec392631193b30cea8001fceef50a27226c4b509e72d9a10d027d93d5b9373c70ccc9ccf5f4b72fcc82b941ea948a6210704cabffcce2a
   languageName: node
   linkType: hard
 
