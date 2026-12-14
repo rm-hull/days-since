@@ -7673,7 +7673,7 @@ __metadata:
     eslint-plugin-react: ^7.37.5
     eslint-plugin-react-hooks: ^7.1.1
     eslint-plugin-testing-library: ^7.16.3
-    framer-motion: ^15.0.1
+    framer-motion: ^15.0.2
     human-time: ^0.0.2
     prettier: ^3.10.2
     react: ^19.3.1
@@ -9699,11 +9699,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^15.0.1":
-  version: 15.0.1
-  resolution: "framer-motion@npm:15.0.1"
+"framer-motion@npm:^15.0.2":
+  version: 15.0.2
+  resolution: "framer-motion@npm:15.0.2"
   dependencies:
-    motion-dom: 15.0.1
+    motion-dom: 15.0.2
     motion-utils: 15.0.0
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
@@ -9716,7 +9716,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 671968d2204c40dab06a64f5fc09744031a6b623d7004bca7bd34b7aab8268d990499287529ea21c08f69ac22ac8b6d5ded73d579fac8741a49675db3a771914
+  checksum: d935edee9e80719157e65370091db0cfb93301e4548ae98ff1374d5e372578c193d2c68035940424d5e84c8c34c1e14287732ba098667c1554e35757bcb1b2c6
   languageName: node
   linkType: hard
 
@@ -12828,12 +12828,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:15.0.1":
-  version: 15.0.1
-  resolution: "motion-dom@npm:15.0.1"
+"motion-dom@npm:15.0.2":
+  version: 15.0.2
+  resolution: "motion-dom@npm:15.0.2"
   dependencies:
     motion-utils: 15.0.0
-  checksum: 36784d4f85f235a288497285e75adb0b29d00e903d375ca9d09b55b3f5668702a76155578288cdb867b2c1b88e80c3f494bb2021a4660a897e1942f69575744d
+  checksum: 4436e2529be1c92679543c68012c276c319fcf932057deb0cc897467155fbc395a12414652d3db8dda533c00390728ff49a583e565b808b36e64c51db22ec5c9
   languageName: node
   linkType: hard
 
