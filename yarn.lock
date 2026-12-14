@@ -7661,11 +7661,11 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^8.75.0
     "@typescript-eslint/parser": ^8.75.0
     eslint: 10.16.0
-    eslint-config-prettier: ^10.1.9
+    eslint-config-prettier: ^10.2.0
     eslint-config-react-app: ^7.0.1
-    eslint-plugin-cypress: ^7.2.0
+    eslint-plugin-cypress: ^7.2.1
     eslint-plugin-import: ^2.32.0
-    eslint-plugin-jest: ^29.17.2
+    eslint-plugin-jest: ^29.17.4
     eslint-plugin-jsx-a11y: ^6.10.2
     eslint-plugin-node: ^11.1.0
     eslint-plugin-prettier: ^5.5.7
@@ -8542,14 +8542,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.9":
-  version: 10.1.9
-  resolution: "eslint-config-prettier@npm:10.1.9"
+"eslint-config-prettier@npm:^10.2.0":
+  version: 10.2.0
+  resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 44b7dc82d4575e1375eabd8f2d3cda963ab65cff09492f7fc46a782f4a379729c2d98c3dfef0be68fddffd76e0e04b673cf96bf2ea3d749124fe74063cce7bb0
+  checksum: 78c99ef104b88095c6830db46df4a90105f0292421a1212812ca110bfeb885d47d81fe5ccfbf7ebd7e4cecc116fc5387710b0c2f2a51acbcf64ed353940e054e
   languageName: node
   linkType: hard
 
@@ -8623,18 +8623,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-cypress@npm:^7.2.0":
-  version: 7.2.0
-  resolution: "eslint-plugin-cypress@npm:7.2.0"
+"eslint-plugin-cypress@npm:^7.2.1":
+  version: 7.2.1
+  resolution: "eslint-plugin-cypress@npm:7.2.1"
   dependencies:
-    globals: ^17.14.0
+    globals: ^17.15.0
   peerDependencies:
     "@typescript-eslint/parser": ">=8"
     eslint: ">=10"
   peerDependenciesMeta:
     "@typescript-eslint/parser":
       optional: true
-  checksum: 59bc96e7d863e4585c1fddb6901f9de35465c55f4ad73258296d9f236d6bb9137b7f55988ccc5a99a02fe3e253e213258cc3f7573f399776e3cea854bff52cc8
+  checksum: 5dbf2d73eef83ffa3e2cf6f1b56a894d7029fa27e20bb2436cd74bf4f98a1479193598c036cec2d039ee35797ecbff32c111507ce6548a55988dcba9bec7c4a7
   languageName: node
   linkType: hard
 
@@ -8735,9 +8735,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:^29.17.2":
-  version: 29.17.2
-  resolution: "eslint-plugin-jest@npm:29.17.2"
+"eslint-plugin-jest@npm:^29.17.4":
+  version: 29.17.4
+  resolution: "eslint-plugin-jest@npm:29.17.4"
   dependencies:
     "@typescript-eslint/utils": ^8.0.0
   peerDependencies:
@@ -8752,7 +8752,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: fa71ee96b940999619adb0b967bdd30d576c0903b9826e493bd41580c2b02326d0f4ef328ac73526ec08d6f5d1d52a498cda215747f6b3f37fa3209a5330014d
+  checksum: 931c546b303098c01eb46b57f112ef70a42270a217361a5248d00aa763d11904ce5b234df721b8d292969b90cba8c1133110b56c797395e278fd89e0007ccabb
   languageName: node
   linkType: hard
 
@@ -10078,10 +10078,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.14.0":
-  version: 17.14.0
-  resolution: "globals@npm:17.14.0"
-  checksum: dad7cb5959e5588c53e72b3519ccddbd9e0c95da5fad7e369e94da14e1ae58a6628ac48ce81347b0d1f6f30d6ee0cff69fa4be3d0649fbc68f6c84d7b1f391cd
+"globals@npm:^17.15.0":
+  version: 17.15.0
+  resolution: "globals@npm:17.15.0"
+  checksum: 5cd1d3dfc77fefc3637df494164e9d7d41266125cc42b5bfd13c8969a053b02d41082ad3ed2e9ed568de0131d5f3c449e846bcabbfaf1a3776bd306d1fe4d198
   languageName: node
   linkType: hard
 
