@@ -7668,7 +7668,7 @@ __metadata:
     eslint-config-react-app: ^7.0.1
     eslint-plugin-cypress: ^7.3.0
     eslint-plugin-import: ^2.32.0
-    eslint-plugin-jest: ^29.17.5
+    eslint-plugin-jest: ^29.18.2
     eslint-plugin-jsx-a11y: ^6.10.2
     eslint-plugin-node: ^11.1.0
     eslint-plugin-prettier: ^5.5.7
@@ -8738,9 +8738,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:^29.17.5":
-  version: 29.17.5
-  resolution: "eslint-plugin-jest@npm:29.17.5"
+"eslint-plugin-jest@npm:^29.18.2":
+  version: 29.18.2
+  resolution: "eslint-plugin-jest@npm:29.18.2"
   dependencies:
     "@typescript-eslint/utils": ^8.0.0
   peerDependencies:
@@ -8755,7 +8755,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 0ae637413fd15b17933c6fab24520bb16620d985b097faee5d674b50da29797d8688677463c27f43e148521e012b5ba06450e7644fafb3860bdcaba7ac8483d6
+  checksum: 634e9c67bda69c7c1c529f3381e0b0fe586f109623f4d8343f5915152aa0b46bd11fe322a6578d3f276840fe2bf9614c6d9e57d83b34353efb0fc68436423d71
   languageName: node
   linkType: hard
 
