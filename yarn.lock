@@ -7676,7 +7676,7 @@ __metadata:
     react-dom: ^19.3.1
     react-error-boundary: ^6.1.7
     react-icons: ^5.7.0
-    react-router-dom: ^7.18.7
+    react-router-dom: ^7.18.8
     react-scripts: 5.0.1
     ts-node: ^10.9.2
     typescript: ^7.0.2
@@ -14862,21 +14862,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router-dom@npm:^7.18.7":
-  version: 7.18.7
-  resolution: "react-router-dom@npm:7.18.7"
+"react-router-dom@npm:^7.18.8":
+  version: 7.18.8
+  resolution: "react-router-dom@npm:7.18.8"
   dependencies:
-    react-router: 7.18.7
+    react-router: 7.18.8
   peerDependencies:
     react: ">=18"
     react-dom: ">=18"
-  checksum: ac1a6a6563a87d0e57eab77aec0e7386c72720f8ae7cc6780a1542d60cef9921eaf861bd43eee8813682346ac089554bf458d696c6fcd71718a8df0eb5fd44f7
+  checksum: 6b72e74d72e0af0b22d1a9209c68d0efaf1c41a6c5fa4158823df4a4f54e93ba722bf53f10e4af11d625768c79f234154b07eb1f32061054dae6473f11416643
   languageName: node
   linkType: hard
 
-"react-router@npm:7.18.7":
-  version: 7.18.7
-  resolution: "react-router@npm:7.18.7"
+"react-router@npm:7.18.8":
+  version: 7.18.8
+  resolution: "react-router@npm:7.18.8"
   dependencies:
     cookie: ^1.0.1
     set-cookie-parser: ^2.6.0
@@ -14889,7 +14889,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 562f37dbb97a604353f3568a6066e05f841fe65cc15269c094d64137e79c9d3d007aa47c815fcf0af33c0d7bc6655c2635513fad96a818d457effe94d8076091
+  checksum: de00bd423e7da819ae6d2bdf00badffdc103af02fd72c9aeee3ac4087995422ab07f3d3f9c430c2bddbf5c54b8b8b97b31a460d771f73d85b27981613b86f382
   languageName: node
   linkType: hard
 
